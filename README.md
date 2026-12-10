@@ -16,10 +16,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img alt="" src="assets/divider-dark.svg" width="1012">
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/profile-tiles-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/profile-tiles-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-tiles-dark-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-tiles-light-mobile.svg">
+    <img alt="5+ años de experiencia backend, 6.75k contribuciones totales en GitHub, 25 repositorios públicos y 90%+ de cobertura de tests" src="assets/profile-tiles-dark-mobile.svg" width="840">
   </picture>
+  <br>
+  <sub>Datos de diciembre de 2026</sub>
 </p>
 
 ## Sobre mí
@@ -32,21 +36,19 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
 
 <table width="100%" cellspacing="0" cellpadding="0">
   <tr>
-    <td valign="top">
+    <td valign="top" width="25%">
       <strong>Backend y datos</strong><br>
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"> <img alt="DRF" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"> <img alt="DRF" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
     </td>
-    <td valign="top">
+    <td valign="top" width="25%">
       <strong>IA y agentes</strong><br>
-      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img alt="MCP" src="https://img.shields.io/badge/MCP-334155?style=flat-square&logo=modelcontextprotocol&logoColor=white"> <img alt="RAG" src="https://img.shields.io/badge/RAG-334155?style=flat-square"> <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"><br>
+      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img alt="MCP" src="https://img.shields.io/badge/MCP-334155?style=flat-square&logo=modelcontextprotocol&logoColor=white"> <img alt="RAG" src="https://img.shields.io/badge/RAG-334155?style=flat-square"> <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
+    <td valign="top" width="25%">
       <strong>Infraestructura</strong><br>
       <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"> <img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
     </td>
-    <td valign="top">
+    <td valign="top" width="25%">
       <strong>Calidad y observabilidad</strong><br>
       <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square"> <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
     </td>
@@ -71,19 +73,7 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
 
 </details>
 
-## Actividad
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/profile-tiles-dark.svg">
-    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/profile-tiles-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-tiles-dark-mobile.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/profile-tiles-light-mobile.svg">
-    <img alt="5+ años de experiencia backend, 6.75k contribuciones totales en GitHub, 25 repositorios públicos y 90%+ de cobertura de tests" src="assets/profile-tiles-dark-mobile.svg" width="840">
-  </picture>
-  <br>
-  <sub>Datos de diciembre de 2026</sub>
-</p>
 
 <p align="center">
   <picture>
