@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="16" viewBox="0 0 1012 16" role="img" aria-labelledby="sfd6e32d-title sfd6e32d-desc" class="sfd6e32d-root">
+<title id="sfd6e32d-title">Divider</title>
+<desc id="sfd6e32d-desc">Decorative animated divider</desc>
+<style>.sfd6e32d-m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-weight:700;letter-spacing:1.2px}.sfd6e32d-s{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;font-weight:600}.sfd6e32d-b{font-family:'Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;font-weight:800}</style>
+<defs><linearGradient id="sfd6e32d-pulse" x1="0" x2="1"><stop offset="0" stop-color="#0891b2" stop-opacity="0"/><stop offset="0.5" stop-color="#0891b2"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></linearGradient></defs>
+<line x1="0" y1="8" x2="1012" y2="8" stroke="rgba(127,127,127,0.3)" stroke-width="1"/>
+<circle cx="506" cy="8" r="2.5" fill="#0891b2"/>
+<rect x="-220" y="7" width="220" height="2" fill="url(#sfd6e32d-pulse)"><animateTransform attributeName="transform" type="translate" values="0 0;1232 0" keyTimes="0;1" dur="20s" repeatCount="indefinite"/></rect>
+</svg>

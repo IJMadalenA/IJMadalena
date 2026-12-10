@@ -14,7 +14,13 @@
 
 <br clear="all">
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img alt="" src="assets/divider-dark.svg" width="1012">
+  </picture>
+</p>
 
 ## Sobre mí
 
@@ -68,11 +74,24 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
 ## Actividad
 
 <p align="center">
-  <img height="170" alt="Resumen de actividad de IJMadalenA: contribuciones, repositorios públicos y lenguajes principales" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IJMadalenA&theme=tokyonight">
-  <img height="170" alt="Lenguajes principales por commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IJMadalenA&theme=tokyonight">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/profile-tiles-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/profile-tiles-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-tiles-dark-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-tiles-light-mobile.svg">
+    <img alt="5+ años de experiencia backend, 6.75k contribuciones en GitHub, 25 repositorios públicos y 90%+ de cobertura de tests" src="assets/profile-tiles-dark-mobile.svg" width="840">
+  </picture>
+  <br>
+  <sub>Datos de diciembre de 2026</sub>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img alt="" src="assets/divider-dark.svg" width="1012">
+  </picture>
+</p>
 
 <p align="center">
   <strong>¿Hablamos?</strong><br>
