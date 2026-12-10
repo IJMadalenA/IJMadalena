@@ -34,7 +34,7 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
   <tr>
     <td width="55%" valign="top">
       <strong>Backend y datos</strong><br>
-      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"> <img alt="DRF" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=flat-square"><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"> <img alt="DRF" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"><br>
     </td>
     <td width="45%" valign="top">
       <strong>IA y agentes</strong><br>
