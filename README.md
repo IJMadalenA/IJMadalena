@@ -1,76 +1,88 @@
-<!--
-**IsMadalena/IsMadalena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<tr>
+<td width="70%" valign="middle">
 
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+<h1 align="left">Ismael J. Madalena A.</h1>
 
-<img src="https://media.giphy.com/media/heIX5HfWgEYlW/giphy.gif" width="300" height="300" align="center"/>
-<img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="300" height="300" align="center"/>
-<img src="https://media.giphy.com/media/cYU6YcPE5YlJxh6otp/giphy.gif" width="300" height="300" align="center"/>
-<img src="https://media.giphy.com/media/rygLdXcJlqYqQbaUr0/giphy-downsized-large.gif" width="300" height="300" align="center"/>
-https://media.giphy.com/media/Kfl09udXYhbjajJwEt/giphy.gif
-https://media.giphy.com/media/J2awouDsf23R2vo2p5/giphy.gif
-https://giphy.com/stickers/transparent-emoji-emojivid-QaZ0Yu5CbHu4HpBcyZ
-https://giphy.com/stickers/transparent-emoji-emojivid-h8CYgLGGiBbA32rcOC
-https://giphy.com/stickers/emoji-chart-graph-IzLejEn5juzsLN4AqX
-<img align="center" HSPACE="5" src="https://www.eventslooped.com/posts/img/sexy-programming-languages-to-learn-2020/gopher-dance.gif" width="70" height="70" />
+<p align="left"><strong>Backend Engineer · AI Automation · Agent Systems · AI QA</strong></p>
 
-AZURE:
-<img src="https://am3pap007files.storage.live.com/y4m36khvbMH-QVohzbxeiVuGllfg8t47UEu1GRGYWj9vgp2nteS7eKqtii1FtQppvNwbY4nfNLGADI8iDyYnLMkl9aVVO8VRcWrBh0CXssMtaQyhsxN8WZGzHOsgmIunvs7ff6kvqnX0t0dcwymK-BmrGxNuf2L_SDizgcxO2zEcn7kJqXHJlcsaIivdtGse0rR?width=1200&height=936&cropmode=none" width="1200" height="936" />
+<p align="left">Cerca de 5 años construyendo backends Python/Django para finanzas, salud y ciberseguridad.</p>
 
--->
-
-## Hello and welcome visitor <img align="center" src="https://media.giphy.com/media/dalJ0CpF7hwmN1nZXe/giphy.gif" width="30" height="30" />
-
-<h1 align="center"> I'm Ismael Madalena A. </h1>
-
-<img src="https://media.giphy.com/media/wwg1suUiTbCY8H8vIA/giphy-downsized-large.gif" width="300" height="300" align="right"/>
-
-<div>
-  <ul>
-    <li> <img align="center" src="https://media.giphy.com/media/JmIJQRb9RnqxvHgvzf/giphy.gif" width="20" height="20" /> I’m currently learning <b>Kubernetes</b> 🐳 and <b>Go</b> 🐰. </li>
-    <li> <img align="center" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWYxMGFjMTA3NTA5NTZiZGZhODY5MWUxODg3ODU4MzdhOWZmMjQ3YiZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PXM/Za38Y5tjGnsvrzRDZa/giphy.gif" width="20" height="20" /> Ask me about <b>Python</b> and <b>Django</b> :snake:. </li>
-    <li> <img align="center" src="https://media.giphy.com/media/m7dLILmScZoGjiO2Nw/giphy.gif" width="20" height="20" /> How to reach me?
-      <ul>
-        <li> <img align="center" src="https://media.giphy.com/media/QuVhBJhDRG3Wr5vIOr/giphy.gif" width="20" height="20" /> <a href="https://ijmadalena.com">My Web.</a></li>
-        <li> <img align="center" src="https://github.com/user-attachments/assets/8453aa90-761a-4102-8a2a-173427687665" width="20" height="20" /> <a href="https://www.linkedin.com/in/ijmadalena/">My LinkedIn.</a> </li>
-      </ul>
-    </li>
-    <li> <img align="center" src="https://media.giphy.com/media/QuVhBJhDRG3Wr5vIOr/giphy.gif" width="20" height="20" />My free time is spent playing guitar 🎸, exercising 💪 and reading everything I can get my hands on 📚.</li> 
-  </ul>
-</div>
-
-___
-
-<br>
-<br>
-
-## __Languages, frameworks and libraries that I have worked with:__
-
-<br>
-
-<p align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" width="120" height="120" />
+<p align="left">
+  <a href="https://www.linkedin.com/in/ijmadalena/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:contact@ijmadalena.com"><img alt="Email" src="https://img.shields.io/badge/contact@ijmadalena.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <img alt="Madrid, España" src="https://img.shields.io/badge/Madrid-Espa%C3%B1a-334155?style=flat-square&logo=googlemaps&logoColor=white">
 </p>
 
+</td>
+<td width="30%" align="right" valign="middle">
+  <img src="assets/binary-cat.gif" width="184" alt="Gato formado por código binario">
+</td>
+</tr>
+</table>
+
+---
+
+## Sobre mí
+
+Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, LangChain y n8n— con QA automatizado y entornos deterministas.
+
+> Si no es reproducible y observable, no está terminado.
+
+## Stack
+
+<table width="100%" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="55%" valign="top">
+      <strong>Backend y datos</strong><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"> <img alt="DRF" src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img alt="Oracle" src="https://img.shields.io/badge/Oracle-F80000?style=flat-square"><br>
+    </td>
+    <td width="45%" valign="top">
+      <strong>IA y agentes</strong><br>
+      <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img alt="MCP" src="https://img.shields.io/badge/MCP-334155?style=flat-square&logo=modelcontextprotocol&logoColor=white"> <img alt="RAG" src="https://img.shields.io/badge/RAG-334155?style=flat-square"> <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="55%" valign="top">
+      <strong>Infraestructura</strong><br>
+      <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"> <img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"> <img alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+    </td>
+    <td width="45%" valign="top">
+      <strong>Calidad y observabilidad</strong><br>
+      <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square"> <img alt="Ruff" src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black"> <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white">
+    </td>
+  </tr>
+</table>
+
+## Experiencia
+
+| Periodo | Rol y empresa | Impacto |
+|:--|:--|:--|
+| 2025‑26 | **Software Engineer** · Tecnologías Plexus | Arquitecturas modulares, ingeniería asistida por agentes (MCP, Playwright), entornos deterministas y QA automatizado. |
+| 2023‑24 | **Backend Developer** · Indra Group (SIA) | Refactor de legacy Django/Oracle, optimización de endpoints y consultas; cobertura de tests >90%. |
+| 2022‑23 | **Backend & DevOps** · Qaleon Solutions | Docenas de DAGs de Airflow, PostgreSQL, Docker y administración de Ubuntu Server. |
+| 2021 | **Backend Developer** · Hackrocks | API REST con DRF bajo TDD; cobertura >90%. |
+
+<details>
+<summary><strong>Trabajo seleccionado</strong></summary>
+
+- **SlowInvestor** — Plataforma de análisis de inversión a largo plazo y backtesting. Backend Django orquestado por un tribunal multiagente, flujos n8n para scraping financiero y observabilidad completa con Grafana, Loki, Promtail, GlitchTip y Uptime Kuma.
+- **Pragmacy** — Aplicación clínica offline para atención primaria y urgencias. Backend Django con trazabilidad médica y referencias a guías de práctica clínica y fichas técnicas CIMA/AEMPS.
+- **GrooveForge** — Estación de trabajo musical multiplataforma con Tauri, TypeScript, Rust y C++. Motor de detección de tono FFT-ACF y looper circular cuantizado de cuatro capas.
+
+</details>
+
+## Actividad
+
 <p align="center">
-  <img src="https://www.django-rest-framework.org/img/logo.png" width="209" height="90" />
-  <img src="https://cdn.freebiesupply.com/logos/large/2x/django-logo-png-transparent.png" width="70" height="90" />
+  <img height="170" alt="Resumen de actividad de IJMadalenA: contribuciones, repositorios públicos y lenguajes principales" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IJMadalenA&theme=tokyonight">
+  <img height="170" alt="Lenguajes principales por commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IJMadalenA&theme=tokyonight">
 </p>
 
+---
+
 <p align="center">
-  <img align="center" HSPACE="5" src="https://user-images.githubusercontent.com/2575745/67964810-4d9a2980-fbd7-11e9-8cf7-661ded187ee6.png" width="65" height="65" />
-  <img align="center" HSPACE="5" src="https://cdn-icons-png.flaticon.com/512/5969/5969059.png" width="70" height="70" />
-  <img align="center" HSPACE="5" src="https://github.com/user-attachments/assets/48350f5f-7860-4fc7-8d5b-73f7c470c56f" width="70" height="60" />
-  <img align="center" HSPACE="5" src="https://cdn.freebiesupply.com/logos/large/2x/postgresql-logo-png-transparent.png" width="70" height="60" />
+  <strong>¿Hablamos?</strong><br>
+  <a href="mailto:contact@ijmadalena.com">contact@ijmadalena.com</a> ·
+  <a href="https://www.linkedin.com/in/ijmadalena/">LinkedIn</a>
 </p>
-<br>
-
-### And this is my natural environment:
-
-<p align="center">
-  <img align="center" HSPACE="10" src="https://media.giphy.com/media/cYU6YcPE5YlJxh6otp/giphy.gif" width="100" height="100" />
-
-___
