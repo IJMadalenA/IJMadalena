@@ -1,6 +1,4 @@
-<table width="100%" cellspacing="0" cellpadding="0" border="0">
-<tr>
-<td width="70%" valign="middle">
+<img src="assets/binary-cat.gif" width="184" align="right" hspace="16" alt="Gato formado por código binario">
 
 <h1 align="left">Ismael J. Madalena A.</h1>
 
@@ -14,12 +12,7 @@
   <img alt="Madrid, España" src="https://img.shields.io/badge/Madrid-Espa%C3%B1a-334155?style=flat-square&logo=googlemaps&logoColor=white">
 </p>
 
-</td>
-<td width="30%" align="right" valign="middle">
-  <img src="assets/binary-cat.gif" width="184" alt="Gato formado por código binario">
-</td>
-</tr>
-</table>
+<br clear="all">
 
 ---
 
