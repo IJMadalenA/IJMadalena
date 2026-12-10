@@ -79,7 +79,7 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
     <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/profile-tiles-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-tiles-dark-mobile.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-tiles-light-mobile.svg">
-    <img alt="5+ años de experiencia backend, 6.75k contribuciones en GitHub, 25 repositorios públicos y 90%+ de cobertura de tests" src="assets/profile-tiles-dark-mobile.svg" width="840">
+    <img alt="5+ años de experiencia backend, 6.75k contribuciones totales en GitHub, 25 repositorios públicos y 90%+ de cobertura de tests" src="assets/profile-tiles-dark-mobile.svg" width="840">
   </picture>
   <br>
   <sub>Datos de diciembre de 2026</sub>
