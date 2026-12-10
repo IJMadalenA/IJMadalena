@@ -64,14 +64,56 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
 | 2022‑23 | **Backend & DevOps** · Qaleon Solutions | Docenas de DAGs de Airflow, PostgreSQL, Docker y administración de Ubuntu Server. |
 | 2021 | **Backend Developer** · Hackrocks | API REST con DRF bajo TDD; cobertura >90%. |
 
-<details>
-<summary><strong>Trabajo seleccionado</strong></summary>
+## Proyectos
 
-- **SlowInvestor** — Plataforma de análisis de inversión a largo plazo y backtesting. Backend Django orquestado por un tribunal multiagente, flujos n8n para scraping financiero y observabilidad completa con Grafana, Loki, Promtail, GlitchTip y Uptime Kuma.
-- **Pragmacy** — Aplicación clínica offline para atención primaria y urgencias. Backend Django con trazabilidad médica y referencias a guías de práctica clínica y fichas técnicas CIMA/AEMPS.
-- **GrooveForge** — Estación de trabajo musical multiplataforma con Tauri, TypeScript, Rust y C++. Motor de detección de tono FFT-ACF y looper circular cuantizado de cuatro capas.
+### SlowInvestor
 
-</details>
+Plataforma de análisis de inversión a largo plazo y backtesting. n8n alimenta el sistema con datos financieros, Django/DRF concentra el dominio y el motor de backtesting, y un tribunal multiagente evalúa cada tesis antes de emitir un veredicto. La operación se observa con Grafana, Loki, Promtail, GlitchTip y Uptime Kuma.
+
+**Arquitectura**
+
+```mermaid
+flowchart LR
+    subgraph ING["Ingesta"]
+        A["Fuentes financieras"] --> B["n8n"]
+    end
+    subgraph CORE["Dominio"]
+        C[("PostgreSQL")]
+        D["Django + DRF"]
+        E["Motor de backtesting"]
+        F["Tribunal multiagente"]
+    end
+    B --> C
+    C --> D
+    D --> E
+    D --> F
+    E --> G["Tesis y veredictos"]
+    F --> G
+    D -.-> H["Grafana · Loki · Promtail · GlitchTip · Uptime Kuma"]
+```
+
+**Patrones agénticos**
+
+```mermaid
+flowchart TD
+    O["Orchestrator"] --> W["Workers especializados"]
+    W --> R["Reflection"]
+    R --> RT{"Router"}
+    RT -->|"falta evidencia"| O
+    RT -->|"cierra"| V["Veredicto trazable"]
+    classDef accent fill:#0E7490,stroke:#0891B2,color:#FFFFFF
+    class O,RT accent
+```
+
+La arquitectura separa ingestión, dominio y deliberación. El Orchestrator reparte el trabajo entre workers; Reflection critica y busca contradicciones; el Router decide si hace falta otra ronda o si ya hay evidencia suficiente. El diseño prioriza que cada veredicto sea trazable y reproducible.
+
+### Pragmacy
+
+Aplicación clínica offline para atención primaria y urgencias. Backend Django con trazabilidad médica y referencias a guías de práctica clínica y fichas técnicas CIMA/AEMPS.
+
+### GrooveForge
+
+Estación de trabajo musical multiplataforma con Tauri, TypeScript, Rust y C++. Motor de detección de tono FFT-ACF y looper circular cuantizado de cuatro capas.
 
 
 
