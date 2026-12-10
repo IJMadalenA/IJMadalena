@@ -72,38 +72,27 @@ Plataforma de análisis de inversión a largo plazo y backtesting. n8n alimenta 
 
 **Arquitectura**
 
-```mermaid
-flowchart LR
-    subgraph ING["Ingesta"]
-        A["Fuentes financieras"] --> B["n8n"]
-    end
-    subgraph CORE["Dominio"]
-        C[("PostgreSQL")]
-        D["Django + DRF"]
-        E["Motor de backtesting"]
-        F["Tribunal multiagente"]
-    end
-    B --> C
-    C --> D
-    D --> E
-    D --> F
-    E --> G["Tesis y veredictos"]
-    F --> G
-    D -.-> H["Grafana · Loki · Promtail · GlitchTip · Uptime Kuma"]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/slowinvestor-arch-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/slowinvestor-arch-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/slowinvestor-arch-dark-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/slowinvestor-arch-light-mobile.svg">
+    <img alt="Arquitectura de SlowInvestor: fuentes financieras, n8n, PostgreSQL, Django/DRF, backtesting, tribunal multiagente y observabilidad" src="assets/slowinvestor-arch-dark.svg" width="840">
+  </picture>
+</p>
 
 **Patrones agénticos**
 
-```mermaid
-flowchart TD
-    O["Orchestrator"] --> W["Workers especializados"]
-    W --> R["Reflection"]
-    R --> RT{"Router"}
-    RT -->|"falta evidencia"| O
-    RT -->|"cierra"| V["Veredicto trazable"]
-    classDef accent fill:#0E7490,stroke:#0891B2,color:#FFFFFF
-    class O,RT accent
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/slowinvestor-agents-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/slowinvestor-agents-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/slowinvestor-agents-dark-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/slowinvestor-agents-light-mobile.svg">
+    <img alt="Patrones agénticos de SlowInvestor: Orchestrator, Workers, Reflection y Router con vuelta de evidencia y veredicto final" src="assets/slowinvestor-agents-dark.svg" width="840">
+  </picture>
+</p>
 
 La arquitectura separa ingestión, dominio y deliberación. El Orchestrator reparte el trabajo entre workers; Reflection critica y busca contradicciones; el Router decide si hace falta otra ronda o si ya hay evidencia suficiente. El diseño prioriza que cada veredicto sea trazable y reproducible.
 
