@@ -96,6 +96,34 @@ Plataforma de análisis de inversión a largo plazo y backtesting. n8n alimenta 
 
 La arquitectura separa ingestión, dominio y deliberación. El Orchestrator reparte el trabajo entre workers; Reflection critica y busca contradicciones; el Router decide si hace falta otra ronda o si ya hay evidencia suficiente. El diseño prioriza que cada veredicto sea trazable y reproducible.
 
+### pg-optima
+
+Auditor determinista de SQL de solo lectura para PostgreSQL. Recibe una consulta, la valida con `sqlglot`, mide el plan real en un sandbox aislado y propone reescrituras o índices. Una propuesta solo se acepta si demuestra **equivalencia exacta de filas** y una **mejora medida** de buffers o tiempo: el LLM propone, el motor verifica.
+
+[Ver repositorio](https://github.com/IJMAdalenA/pg-optima) · 647 tests · 93.68 % de cobertura · CI en GitHub Actions · release `v0.1.0`.
+
+**Arquitectura**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pgoptima-arch-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pgoptima-arch-light.svg">
+    <img alt="Arquitectura de pg-optima: API, CLI y Admin entran al AuditOrchestrator; el núcleo determinista y el proveedor LLM se coordinan con sandbox_db y app_db" src="assets/pgoptima-arch-dark.svg" width="840">
+  </picture>
+</p>
+
+**Patrones agénticos**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pgoptima-agents-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pgoptima-agents-light.svg">
+    <img alt="Patrones agénticos de pg-optima: prompt chaining, routing, evaluator-optimizer, tool use, guardrails y presupuesto con feedback estructurado" src="assets/pgoptima-agents-dark.svg" width="840">
+  </picture>
+</p>
+
+La implementación combina **prompt chaining** (router, diagnóstico y síntesis), **routing** entre reescritura e índice, **evaluator-optimizer** con feedback estructurado y **guardrails deterministas**: compuerta AST fail-closed, sandbox con `ROLLBACK`, equivalencia bidireccional y presupuesto de tokens/coste antes de cada llamada. El LLM nunca ejecuta SQL directo; cada candidata pasa por las mismas compuertas.
+
 ### Pragmacy
 
 Aplicación clínica offline para atención primaria y urgencias. Backend Django con trazabilidad médica y referencias a guías de práctica clínica y fichas técnicas CIMA/AEMPS.
