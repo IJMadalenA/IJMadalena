@@ -70,6 +70,8 @@ Diseño automatizaciones con IA y sistemas agénticos verificables —MCP, RAG, 
 
 Plataforma de análisis de inversión a largo plazo y backtesting. n8n alimenta el sistema con datos financieros, Django/DRF concentra el dominio y el motor de backtesting, y un tribunal multiagente evalúa cada tesis antes de emitir un veredicto. La operación se observa con Grafana, Loki, Promtail, GlitchTip y Uptime Kuma.
 
+[Ver repositorio](https://github.com/IJMadalenA/slow-investor)
+
 **Arquitectura**
 
 <p align="center">
@@ -124,13 +126,15 @@ Auditor determinista de SQL de solo lectura para PostgreSQL. Recibe una consulta
 
 La implementación combina **prompt chaining** (router, diagnóstico y síntesis), **routing** entre reescritura e índice, **evaluator-optimizer** con feedback estructurado y **guardrails deterministas**: compuerta AST fail-closed, sandbox con `ROLLBACK`, equivalencia bidireccional y presupuesto de tokens/coste antes de cada llamada. El LLM nunca ejecuta SQL directo; cada candidata pasa por las mismas compuertas.
 
-### Pragmacy
+### CiteGuard
 
-Aplicación clínica offline para atención primaria y urgencias. Backend Django con trazabilidad médica y referencias a guías de práctica clínica y fichas técnicas CIMA/AEMPS.
+Motor de investigación documental que **solo publica afirmaciones respaldadas por una cita literal**. Cada claim queda ligado a un `chunk_id` real de la ejecución; si el corpus no contiene evidencia suficiente, responde `INSUFFICIENT_EVIDENCE` en vez de inventar. Incluye API asíncrona, CLI y consola de auditoría Next.js.
 
-### GrooveForge
+[Ver repositorio](https://github.com/IJMadalenA/citeguard) · 350 tests · 93.07 % de cobertura · benchmark de 20 casos.
 
-Estación de trabajo musical multiplataforma con Tauri, TypeScript, Rust y C++. Motor de detección de tono FFT-ACF y looper circular cuantizado de cuatro capas.
+La recuperación combina **sectioning** (1–4 subconsultas en paralelo), **agentic RAG** (búsqueda híbrida, referencias cruzadas y grader con rondas acotadas) y **voting** con tres verificadores heterogéneos. La compuerta de cita es determinista y no gasta tokens; solo los claims con cita literal llegan al panel. El consenso exige `>= 2 SUPPORTED` y cero `CONTRADICTED`.
+
+**Stack:** Python 3.13 · Django 5.2 + Django-Ninja · PostgreSQL 17 + pgvector · Next.js 16.
 
 
 
