@@ -128,6 +128,22 @@ La implementación combina **prompt chaining** (router, diagnóstico y síntesis
 
 ### CiteGuard
 
+**En simple**
+
+Imagina un investigador que trabaja con el expediente abierto. Puede resumir, comparar y redactar, pero cada frase que afirma tiene que poder señalar con el dedo el documento exacto que la respalda. Si el expediente no contiene esa prueba, no rellena el hueco: dice que no hay evidencia suficiente. Es útil para contratos, normativa, políticas internas o informes donde una cita inventada es peor que un «no lo sé».
+
+**Cómo funciona**
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 1012px)" srcset="assets/citeguard-flow-dark.svg">
+    <source media="(prefers-color-scheme: light) and (min-width: 1012px)" srcset="assets/citeguard-flow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/citeguard-flow-dark-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/citeguard-flow-light-mobile.svg">
+    <img alt="Flujo de CiteGuard: pregunta, plan de una a cuatro subconsultas, búsqueda híbrida con referencias, redacción de afirmaciones, compuerta de cita literal y panel de tres verificadores; solo publica con al menos dos apoyos y cero contradicciones, o responde INSUFFICIENT_EVIDENCE" src="assets/citeguard-flow-dark.svg" width="840">
+  </picture>
+</p>
+
 Motor de investigación documental que **solo publica afirmaciones respaldadas por una cita literal**. Cada claim queda ligado a un `chunk_id` real de la ejecución; si el corpus no contiene evidencia suficiente, responde `INSUFFICIENT_EVIDENCE` en vez de inventar. Incluye API asíncrona, CLI y consola de auditoría Next.js.
 
 [Ver repositorio](https://github.com/IJMadalenA/citeguard) · 350 tests · 93.07 % de cobertura · benchmark de 20 casos.

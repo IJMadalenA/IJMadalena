@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 780" role="img" aria-labelledby="cg-title cg-desc">
+<title id="cg-title">CiteGuard: de la pregunta a la respuesta verificada</title>
+<desc id="cg-desc">Flujo de CiteGuard: pregunta, plan, busqueda, redaccion, compuerta de cita literal y panel de verificadores. Solo publica con evidencia y consenso.</desc>
+<defs><marker id="cg-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/></marker></defs>
+<rect width="320" height="780" fill="#f8fafc"/>
+<text x="16" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a" text-anchor="start">CiteGuard · cómo funciona</text>
+<text x="16" y="56" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">Una respuesta solo se publica</text>
+<text x="16" y="73" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">si cada frase se puede señalar</text>
+<text x="16" y="90" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start">en el texto original.</text>
+<rect x="14" y="108" width="292" height="68" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+  <circle cx="36" cy="132" r="10" fill="#0f766e"/>
+  <text x="36" y="136" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="56" y="135" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Pregunta</text>
+  <text x="56" y="153" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">Consulta compuesta</text>
+  <text x="56" y="167" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">sobre tu corpus</text>
+<line x1="160" y1="176" x2="160" y2="188" stroke="#0f766e" stroke-width="1.6" marker-end="url(#cg-arrow)"/>
+<rect x="14" y="188" width="292" height="68" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+  <circle cx="36" cy="212" r="10" fill="#0f766e"/>
+  <text x="36" y="216" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="56" y="215" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Plan</text>
+  <text x="56" y="233" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">1-4 subconsultas</text>
+  <text x="56" y="247" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">en paralelo</text>
+<line x1="160" y1="256" x2="160" y2="268" stroke="#0f766e" stroke-width="1.6" marker-end="url(#cg-arrow)"/>
+<rect x="14" y="268" width="292" height="68" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+  <circle cx="36" cy="292" r="10" fill="#0f766e"/>
+  <text x="36" y="296" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="56" y="295" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Busca</text>
+  <text x="56" y="313" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">densa + léxica</text>
+  <text x="56" y="327" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">+ referencias</text>
+<line x1="160" y1="336" x2="160" y2="348" stroke="#0f766e" stroke-width="1.6" marker-end="url(#cg-arrow)"/>
+<rect x="14" y="348" width="292" height="68" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.4"/>
+  <circle cx="36" cy="372" r="10" fill="#0f766e"/>
+  <text x="36" y="376" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="56" y="375" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Redacta</text>
+  <text x="56" y="393" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">claims con cita</text>
+  <text x="56" y="407" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">textual</text>
+<line x1="160" y1="416" x2="160" y2="428" stroke="#0f766e" stroke-width="1.6" marker-end="url(#cg-arrow)"/>
+<rect x="14" y="428" width="292" height="68" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.4"/>
+  <circle cx="36" cy="452" r="10" fill="#0f766e"/>
+  <text x="36" y="456" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="56" y="455" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Compuerta</text>
+  <text x="56" y="473" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">¿cita literal?</text>
+  <text x="56" y="487" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">0 tokens</text>
+<line x1="160" y1="496" x2="160" y2="508" stroke="#0f766e" stroke-width="1.6" marker-end="url(#cg-arrow)"/>
+<rect x="14" y="508" width="292" height="68" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.4"/>
+  <circle cx="36" cy="532" r="10" fill="#0f766e"/>
+  <text x="36" y="536" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="56" y="535" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start">Panel</text>
+  <text x="56" y="553" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">3 verificadores</text>
+  <text x="56" y="567" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">≥2 sí · 0 en contra</text>
+<rect x="14" y="600" width="292" height="56" rx="10" fill="#ecfdf5" stroke="#047857" stroke-width="1.4"/>
+  <text x="30" y="624" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#065f46" text-anchor="start">RESPUESTA VERIFICADA</text>
+  <text x="30" y="644" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#047857" text-anchor="start">Cita literal + consenso.</text>
+<rect x="14" y="664" width="292" height="56" rx="10" fill="#fff1f2" stroke="#be123c" stroke-width="1.4"/>
+  <text x="30" y="688" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9f1239" text-anchor="start">INSUFFICIENT_EVIDENCE</text>
+  <text x="30" y="708" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#be123c" text-anchor="start">Si no hay prueba, no inventa.</text>
+<text x="16" y="746" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">Sectioning · Agentic RAG · Voting</text>
+<text x="16" y="762" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">PostgreSQL 17 + pgvector</text>
+</svg>
